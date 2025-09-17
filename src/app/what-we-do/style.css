@@ -1,0 +1,495 @@
+#what-we-do {
+    #banner .main-head {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* INNOVATIVE SERVICES FOR THE AI-DRIVEN WORLD  */
+    #Innovative-Services {
+        background-color: var(--black);
+        padding-top: 100px;
+        padding-bottom: 100px;
+
+        .textdesc {
+            color: #4E4E4E;
+        }
+
+        img {
+            border-radius: 40px;
+            margin-top: 30px;
+        }
+
+        .Innovative-Services-top {
+            margin-top: 50px;
+
+            a.common-btn {
+                background-color: var(--main-color);
+                color: var(--white);
+                border: 1px solid var(--main-color);
+            }
+        }
+
+        .Core-Service-Areas {
+            padding-top: 100px;
+
+            .first-col,
+            .fourth-col {
+                .challenges-boxes {
+                    height: 290px;
+                }
+            }
+
+            .second-col {
+                .challenges-boxes {
+                    height: 330px;
+                }
+            }
+
+            .third-col {
+                .challenges-boxes {
+                    height: 280px;
+                }
+            }
+
+            .challenges-boxes {
+                background-image: url(../assests/Challenges-box-bg.webp);
+                padding: 30px;
+                border-radius: 32px;
+                margin-top: 30px;
+
+                h4 {
+                    font-family: var(--font-manrope);
+                    font-size: 22px;
+                    margin-bottom: 0;
+                    line-height: 2.001rem;
+                    padding-bottom: 10px;
+                }
+
+                .textdesc {
+                    color: var(--white);
+                    width: 100%;
+                    text-align: left;
+                    font-weight: 300;
+                    line-height: 24px;
+                    font-size: 14px;
+                }
+
+                .icon {
+                    border: 1px solid var(--main-color);
+                    width: 70px;
+                    height: 70px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 50%;
+
+
+                    img {
+                        width: 50%;
+                        margin-top: 0;
+                    }
+                }
+
+                .box-footer {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding-top: 15px;
+
+                    a {
+                        color: var(--main-color);
+                        font-family: var(--font-manrope);
+                        text-decoration: none;
+
+                        svg {
+                            margin-left: 7px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    /* HOW OUR AI WORKS – AT A GLANCE */
+    #ai-works {
+        padding-top: 100px;
+        padding-bottom: 100px;
+        text-align: center;
+
+        .main-head,
+        .textdesc {
+            color: var(--black);
+        }
+
+        .top-space {
+            padding-top: 30px;
+            padding-bottom: 50px;
+        }
+
+        .ai-works-inner {
+            background-color: #F8F8F8;
+            border: 1px solid #eee;
+            border-radius: 20px;
+            padding: 40px 20px;
+            box-shadow: 0px 1px 4px 1px rgba(0, 0, 0, 0.2);
+            height: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            img {
+                width: 50px;
+            }
+
+            h3 {
+                padding-top: 16px;
+                padding-bottom: 4px;
+                color: var(--black);
+                font-size: 22px;
+                font-weight: 600;
+            }
+
+            .textdesc {
+                margin-bottom: 0;
+            }
+        }
+
+        .common-btn {
+            background-color: var(--main-color);
+            color: var(--white);
+
+            &:hover {
+                background-color: var(--black);
+            }
+        }
+    }
+
+    /* Real Advantage */
+    #real-advantage {
+        background-color: var(--black);
+        padding-top: 100px;
+        padding-bottom: 120px;
+
+        /* .main-head {
+            padding-right: 80px;
+        } */
+        .textdesc {
+            color: #4E4E4E;
+        }
+
+        .left {
+            padding-right: 30px;
+
+            img {
+                border-radius: 40px;
+                margin-top: 30px;
+                height: 430px;
+                object-fit: cover;
+            }
+        }
+
+        .right {
+            padding-top: 20px;
+
+            .textdesc {
+                color: #4E4E4E;
+            }
+
+            .icon-list {
+                display: flex;
+                gap: 20px;
+                padding-top: 25px;
+
+                .icon {
+                    width: 66px;
+                    height: 59px;
+                    border: 1px solid var(--main-color);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                }
+
+                .content {
+                    width: 95%;
+
+                    h3 {
+                        color: var(--main-color);
+                        font-size: 18px;
+                        font-weight: 600;
+                    }
+
+                    p {
+                        font-family: var(--font-manrope);
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+
+    /* COMMON QUESTION  */
+    #common-question {
+        padding-top: 100px;
+        padding-bottom: 60px;
+        background-color: var(--black);
+
+        .main-head {
+            font-size: 42px;
+        }
+
+        .textdesc {
+            width: 90%;
+        }
+
+
+        .faq-heading {
+            font-size: 28px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .faq-item {
+            border: 1px solid #ffffff61;
+            border-radius: 12px;
+            background: transparent;
+        }
+
+        .faq-item.active {
+            border: 1px solid var(--main-color);
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            background: none;
+            border: none;
+            font-size: 18px;
+            font-weight: 500;
+            text-align: left;
+            cursor: pointer;
+            padding: 20px;
+
+            span {
+                font-family: var(--font-manrope);
+                font-weight: 500;
+                font-size: 16px;
+                color: var(--white);
+            }
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+            fill: var(--main-color);
+            font-size: 22px !important;
+        }
+
+        .faq-icon.rotate {
+            transform: rotate(180deg);
+        }
+
+        /* Smooth animation */
+        .faq-answer-wrapper {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .faq-answer {
+            color: #aaa;
+            font-size: 14px;
+            line-height: 1.5;
+            font-family: var(--font-poppins);
+            margin-bottom: 0;
+            padding: 0 20px 20px 20px;
+        }
+
+
+    }
+}
+
+
+/* mobile responsivness */
+@media only screen and (max-width: 600px) {
+    #what-we-do {
+        #banner {
+            .main-head {
+                width: 100%;
+            }
+        }
+
+        /* INNOVATIVE SERVICES FOR THE AI-DRIVEN WORLD */
+        #Innovative-Services {
+            text-align: center;
+            padding-top: 80px;
+            padding-bottom: 80px;
+
+            img {
+                margin-top: 20px;
+            }
+
+            .rotate {
+                flex-direction: column-reverse;
+
+                .Innovative-Services-top {
+                    margin-top: 30px;
+                }
+            }
+
+            .Core-Service-Areas {
+                padding-top: 80px;
+
+                .textdesc {
+                    margin-bottom: 0;
+                    padding-top: 5px;
+                }
+
+                .first-col,
+                .second-col,
+                .third-col,
+                .fourth-col {
+                    .challenges-boxes {
+                        height: auto;
+                    }
+                }
+
+                .challenges-boxes {
+                    h4 {
+                        text-align: left;
+                    }
+
+                    .box-footer a {
+                        width: 70%;
+                        text-align: left;
+                    }
+                }
+            }
+        }
+
+        /* HOW OUR AI WORKS – AT A GLANCE */
+        #ai-works {
+            padding: 80px 15px;
+
+            .main-head,
+            .textdesc {
+                padding: 0;
+            }
+
+            .top-space {
+                padding-top: 10px;
+                padding-bottom: 30px;
+            }
+
+            .ai-works-inner {
+                height: auto;
+                margin-bottom: 30px;
+            }
+        }
+
+        /* Real Advantage */
+        #real-advantage {
+            padding: 60px 15px;
+            text-align: center;
+
+            .textdesc {
+                padding-top: 10px;
+            }
+
+            .left {
+                padding-right: 0;
+                padding-left: 0;
+
+                img {
+                    height: auto;
+                    margin-top: 10px;
+                }
+            }
+
+            .right {
+                padding: 0;
+
+                .icon-list {
+                    display: block;
+
+                    .content {
+                        width: 100%;
+                    }
+
+                    .icon {
+                        margin: 0 auto;
+                        margin-bottom: 20px;
+                        height: 64px;
+                    }
+                }
+            }
+        }
+
+        /* COMMON QUESTION */
+        #common-question {
+            padding-top: 0px;
+            padding-bottom: 0;
+            text-align: center;
+
+            .main-head {
+                font-size: 30px;
+            }
+
+            .textdesc {
+                width: 100%;
+            }
+
+            .faq-answer {
+                text-align: left;
+            }
+        }
+    }
+
+
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+    #what-we-do {
+        #Innovative-Services {
+
+            .main-head,
+            .textdesc {
+                text-align: center;
+            }
+
+            a.common-btn {
+                margin: 0 auto;
+            }
+
+            .rotate {
+                flex-direction: column-reverse;
+            }
+
+            .Innovative-Services-top {
+                display: flex;
+                margin-top: 20px;
+            }
+
+            .Core-Service-Areas .first-col .challenges-boxes {
+                height: auto;
+            }
+        }
+
+        #ai-works {
+            .ai-works-inner {
+                height: auto;
+            }
+        }
+    }
+}

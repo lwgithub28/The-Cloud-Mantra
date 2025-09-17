@@ -1,0 +1,154 @@
+* {
+  color: #d0d0d0;
+}
+
+:root {
+  --white: #ffffff;
+  --black: #000000;
+  --main-color: #F15928;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.textdesc {
+  font-family: var(--font-manrope);
+}
+
+.bgimg {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none !important;
+}
+
+a.common-btn {
+  font-family: var(--font-poppins);
+  background-color: var(--white);
+  padding: 12px 40px;
+  border-radius: 32px;
+  color: var(--black);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.4s ease, transform 0.4s ease, color 0.4s ease;
+  line-height: 24px;
+  border: 1px solid var(--white);
+
+  &:hover {
+    border: 1px solid var(--white);
+    background-color: var(--main-color);
+    color: var(--white);
+    transition: background 0.4s ease, transform 0.4s ease, color 0.4s ease;
+  }
+}
+
+.main-head {
+  color: var(--white);
+  font-size: 50px;
+  font-weight: 600;
+  font-family: var(--font-manrope);
+
+}
+
+.textdesc {
+  color: #aaaaaa;
+  font-family: var(--font-poppins);
+  font-size: 15px;
+}
+
+
+/* ALWAYS EXPLORING */
+#always-exploring,
+#journey-today {
+  text-align: center;
+  background-image: url(./assests/It\'s\ time\ to\ upgrade.webp);
+  background-color: var(--black);
+  padding-bottom: 100px;
+  padding-top: 100px;
+
+  .main-head {
+    font-size: 50px;
+    font-weight: 600;
+    padding-bottom: 15px;
+  }
+
+  p.textdesc {
+    width: 70%;
+    margin: 0 auto;
+    line-height: 30px;
+    padding-bottom: 30px;
+    color: var(--white);
+  }
+
+  .double-btn {
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+
+    .common-btn {
+      width: 200px;
+      padding: 12px 30px;
+    }
+  }
+}
+
+
+
+@media (max-width: 600px) {
+  .p-sm-0 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .main-head {
+    font-size: 30px;
+    line-height: 2.6rem;
+  }
+
+  #always-exploring,
+  #journey-today {
+    padding: 60px 15px;
+    padding-top: 0;
+
+    .main-head {
+      font-size: 30px;
+      padding: 0;
+    }
+
+    p.textdesc {
+      width: 100%;
+      padding: 0;
+    }
+
+    .double-btn {
+      margin-top: 20px;
+      flex-direction: column;
+
+      .common-btn {
+        width: 200px;
+        padding: 12px 15px;
+        margin: 0 auto;
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+  #banner {
+
+    .main-head,
+    .textdesc {
+      width: 100% !important;
+    }
+  }
+}
