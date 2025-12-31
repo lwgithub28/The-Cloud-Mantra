@@ -1,0 +1,312 @@
+#Indusatries {
+    #banner {
+        .main-head {
+            width: 70%;
+        }
+    }
+
+    /* SOLVING INDUSTRY CHALLENGES WITH AI */
+    #solving-industry-challenges {
+        background-color: var(--black);
+        padding-top: 100px;
+        padding-bottom: 100px;
+
+        .solving-industry-challenges-inner {
+            .main-head {
+                padding-bottom: 12px;
+            }
+
+            .textdesc {
+                color: #4E4E4E;
+            }
+
+            /* .right {
+                padding-left: 30px;
+            
+            
+            } */
+        }
+    }
+
+    /* Intelligence Across Industries  */
+    #intelligence-across-industries {
+        padding-top: 150px;
+
+        .solving-industry-challenges-inner {
+
+            /* .left {
+                padding-right: 18px;
+            }
+
+            .middle {
+                padding-left: 15px;
+                padding-right: 15x;
+            }
+
+            .right {
+                padding-left: 18px;
+            } */
+            .left,
+            .middle,
+            .right {
+                padding-top: 20px;
+            }
+
+            .industries-box {
+                text-align: center;
+                width: 210px;
+
+                .industries-bg {
+                    background-image: url(../assests/industries-bg.webp);
+                    border: 1px solid #ffffff6b;
+                    border-radius: 20px;
+                    padding: 20px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 210px;
+                    height: 200px;
+
+                    img {
+                        width: 35%;
+                    }
+                }
+
+                h3 {
+                    color: var(--main-color);
+                    font-size: 16px;
+                    padding-top: 22px;
+                    padding-bottom: 10px;
+                }
+
+                p {
+                    font-family: var(--font-manrope);
+                    color: #4E4E4E;
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    /* REAL-WORLD IMPACT */
+    .real-world-impact {
+        padding-top: 150px;
+
+        .main-head {
+            padding-bottom: 10px;
+        }
+
+        .left {
+            padding-right: 70px;
+
+            .textdesc {
+                margin-bottom: 35px;
+            }
+
+            .common-btn {
+                background-color: var(--main-color);
+                color: var(--white);
+                border: 1px solid var(--main-color);
+            }
+        }
+
+        .right {
+            padding-left: 60px;
+
+            .funfact-box {
+                h3 {
+                    font-size: 50px;
+                    padding-bottom: 10px;
+                }
+
+                p {
+                    font-family: var(--font-manrope);
+                    color: #4E4E4E;
+                    font-size: 16px;
+                }
+
+
+            }
+
+            .left-box {
+                border-right: 1px solid rgba(255, 255, 255, .14);
+                padding-right: 50px;
+                padding-bottom: 40px;
+            }
+
+            .right-box {
+                padding-left: 40px;
+            }
+
+            .top-border {
+                border-top: 1px solid rgba(255, 255, 255, .14);
+                padding-top: 30px;
+            }
+        }
+    }
+
+    /* TRUSTED TECHNOLOGY PARTNERS */
+    #trusted-technology-partners {
+        background-color: var(--black);
+        padding-top: 100px;
+        padding-bottom: 50px;
+        text-align: center;
+
+        .textdesc {
+            width: 80%;
+            margin: 0 auto;
+            padding-top: 15px;
+        }
+
+        .trusted-technology-partners-icons {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 50px;
+
+            img {
+                width: 14%;
+            }
+
+            .aws,
+            .sap,
+            .ibm {
+                width: 7% !important;
+            }
+
+            .aws {
+                width: 6% !important;
+            }
+        }
+    }
+}
+
+
+/* mobile responsivness */
+@media only screen and (max-width: 600px) {
+    #Indusatries {
+        #banner .main-head {
+            width: 100%;
+        }
+
+        /* SOLVING INDUSTRY CHALLENGES WITH AI */
+        #solving-industry-challenges {
+            padding: 60px 15px;
+            text-align: center;
+        }
+
+        /* INTELLIGENCE ACROSS INDUSTRIES */
+        #intelligence-across-industries {
+            padding-top: 60px;
+            padding-left: 0;
+            padding-right: 0;
+
+            .solving-industry-challenges-inner {
+                .all-industries-box {
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 20px;
+                    padding-top: 20px;
+                    gap: 10px;
+
+                    .left,
+                    .middle,
+                    .right {
+                        padding: 0;
+                    }
+
+                    .industries-box {
+                        width: auto;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+
+                        .industries-bg {
+                            width: 120px;
+                            height: 120px;
+                            padding: 14px;
+                        }
+                    }
+                }
+            }
+        }
+
+        /* REAL-WORLD IMPACT */
+        .real-world-impact {
+            padding-top: 60px;
+
+            .left {
+                padding-left: 0;
+                padding-right: 0;
+            }
+
+            .right {
+                padding-left: 0px;
+                padding-top: 60px;
+                padding-right: 0;
+
+                .left-box {
+                    border-right: none;
+                    padding-right: 0;
+                    padding-bottom: 30px;
+                }
+
+                .right-box {
+                    padding-left: 0px;
+                    padding-right: 0;
+                }
+
+                .mobile-border {
+                    border-top: 1px solid rgba(255, 255, 255, .14);
+                    padding-top: 30px;
+                    padding-bottom: 30px;
+                }
+            }
+        }
+
+        /* TRUSTED TECHNOLOGY PARTNERS */
+        #trusted-technology-partners {
+            padding-top: 60px;
+            padding-bottom: 0;
+
+            h2.main-head,
+            .textdesc {
+                padding: 0;
+            }
+
+            .textdesc {
+                width: 100%;
+            }
+
+            .trusted-technology-partners-icons {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+                padding-bottom: 0px;
+                display: grid;
+
+                .sap {
+                    width: 70% !important;
+                }
+
+                .aws {
+                    width: 60% !important;
+                }
+
+                .ibm {
+                    width: 70% !important;
+                }
+
+                img {
+                    padding-bottom: 15px;
+                    width: 90% !important;
+                }
+            }
+        }
+
+        /* UPGRADE */
+        #upgrade {
+            padding-top: 0;
+        }
+    }
+}

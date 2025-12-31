@@ -1,0 +1,667 @@
+#about-us {
+
+    /* CONNECTED COMMUNITIES */
+    #connected-communities {
+        padding-top: 100px;
+        padding-bottom: 100px;
+
+        .main-head {
+            color: var(--black);
+            font-size: 35px;
+            line-height: 3.2rem;
+        }
+
+        .connected-communities-inner {
+            padding-top: 20px;
+        }
+
+        .left {
+            padding-right: 50px;
+            padding-top: 10px;
+
+            .textdesc {
+                font-family: var(--font-manrope);
+                color: #4E4E4E;
+                font-size: 16px;
+                text-align: justify;
+            }
+
+            .icon-group {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 25px;
+                padding-top: 25px;
+                padding-bottom: 55px;
+            }
+
+            .common-btn {
+                border: 1px solid var(--black);
+            }
+        }
+
+        .right {
+            padding-left: 40px;
+
+            img {
+                border-radius: 40px;
+            }
+        }
+    }
+
+    /* TRUSTED TECHNOLOGY PARTNERS */
+    #trusted-technology-partners {
+        background-color: var(--black);
+        padding-top: 100px;
+        padding-bottom: 100px;
+        text-align: center;
+
+        .textdesc {
+            width: 80%;
+            margin: 0 auto;
+            padding-top: 15px;
+        }
+
+        .trusted-technology-partners-icons {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 50px;
+            border-bottom: 1px solid rgba(255, 255, 255, .14);
+            padding-bottom: 100px;
+
+            img {
+                width: 14%;
+            }
+
+            .aws,
+            .sap,
+            .ibm {
+                width: 7% !important;
+            }
+
+            .aws {
+                width: 6% !important;
+            }
+        }
+
+        .creativity {
+            padding-top: 100px;
+
+            .left {
+                border: 1px solid rgba(255, 255, 255, .14);
+                border-radius: 30px;
+                padding: 40px;
+                text-align: left;
+
+                h2 {
+                    color: var(--main-color);
+                    font-weight: 600;
+                    padding-bottom: 10px;
+                }
+
+                p {
+                    font-family: var(--font-manrope);
+                    line-height: 24px;
+                    padding-bottom: 40px;
+                }
+
+                .common-btn {
+                    background-color: var(--main-color);
+                    border: var(--main-color);
+                    color: var(--white);
+                }
+            }
+
+            .right {
+                padding-left: 50px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+
+                h3 {
+                    text-align: left;
+                    font-size: 40px;
+                    font-family: var(--font-manrope);
+                    font-weight: 600;
+                    line-height: 3.5rem;
+                }
+
+                p {
+                    font-family: var(--font-manrope);
+                    font-size: 15px;
+                    text-align: left;
+                    line-height: 1.5rem;
+                }
+
+                .head-desc {
+                    padding-top: 20px;
+
+                    h3 {
+                        color: var(--main-color);
+                        font-size: 20px;
+                        line-height: 30px;
+                    }
+                }
+
+                .image-box {
+                    display: flex;
+                    gap: 20px;
+                    padding-top: 20px;
+
+                    h4 {
+                        color: var(--main-color);
+                    }
+                }
+            }
+
+        }
+
+        .choose-cloud-mantra {
+            padding-top: 120px;
+
+            .main-head {
+                text-align: left;
+                font-size: 40px;
+            }
+
+            .textdesc {
+                width: 100%;
+                text-align: left;
+                color: #4E4E4E;
+            }
+
+            .choose-inner {
+                padding-top: 50px;
+
+                .left {
+                    img {
+                        border-radius: 20px;
+                        height: 500px;
+                        object-fit: cover;
+                    }
+                }
+
+                .middle {
+                    padding: 40px;
+                    border-radius: 20px;
+                    background-color: #191919;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    height: 500px;
+
+                    .textdesc {
+                        color: #d0d0d0;
+                        font-size: 14px;
+                        line-height: 26px;
+                    }
+
+                    .common-btn {
+                        margin-top: 100px;
+                        background-color: var(--main-color);
+                        border-color: var(--main-color);
+                        color: var(--white);
+                    }
+                }
+
+                .right {
+
+                    .first-box,
+                    .second-box {
+                        background-color: var(--white);
+                        padding: 24px 20px;
+                        border-radius: 20px;
+                        text-align: left;
+                        height: 230px;
+
+                        h3 {
+                            color: var(--main-color);
+                            font-weight: 600;
+                            font-size: 40px;
+                            padding-bottom: 35px;
+                        }
+
+                        h5 {
+                            color: var(--black);
+                            font-size: 15px;
+                            font-weight: bold;
+                        }
+
+                        p {
+                            font-family: var(--font-manrope);
+                            color: #4E4E4E;
+                            font-size: 14px;
+                        }
+                    }
+
+                    .second-box {
+                        margin-top: 35px;
+                    }
+                }
+            }
+        }
+    }
+
+    /* REAL RESULTS */
+    #real-results {
+        background-color: var(--main-color);
+        padding-top: 80px;
+        padding-bottom: 80px;
+
+        .main-head {
+            width: 80%;
+        }
+
+        .textdesc {
+            width: 90%;
+            color: var(--white);
+            color: #ffffffc9;
+            font-size: 15px;
+        }
+
+        .real-results-top {
+            padding-top: 20px;
+
+            .result-box {
+                background-color: var(--white);
+                border-radius: 20px;
+                padding: 30px 20px;
+
+                h3 {
+                    color: var(--black);
+                    font-size: 20px;
+                    font-weight: 600;
+                }
+
+                p {
+                    color: #4E4E4E;
+                    font-family: var(--font-manrope);
+                    font-size: 15px;
+                }
+
+                h2 {
+                    color: var(--main-color);
+                    font-size: 35px;
+                    font-weight: 600;
+                    border-top: 1px solid #80808078;
+                    padding-top: 50px;
+                }
+            }
+        }
+    }
+
+    /* MEET MISSION */
+    #meet-mission {
+        padding-top: 80px;
+        padding-bottom: 80px;
+
+        .left {
+            padding-right: 20px;
+
+            h2.main-head {
+                color: var(--black);
+                font-size: 40px;
+            }
+
+            .textdesc {
+                color: #4E4E4E;
+                font-size: 15px;
+                width: 80%;
+                padding-bottom: 10px;
+                padding-top: 10px;
+            }
+
+            .common-btn {
+                background-color: var(--main-color);
+                color: var(--white);
+            }
+        }
+
+        .mission-outer {
+            padding-bottom: 30px;
+
+            .team-box {
+                img {
+                    border-radius: 20px 20px 0 0;
+                }
+
+                .content {
+                    border: 1px solid #ccc;
+                    border-width: 0 1px 1px 1px;
+                    border-radius: 0 0 20px 20px;
+                    text-align: center;
+                    padding: 20px;
+
+                    h4 {
+                        color: var(--black);
+                        font-size: 18px;
+                        font-weight: 600;
+                    }
+
+                    p {
+                        color: #4E4E4E;
+                        font-family: var(--font-manrope);
+                        font-size: 12px;
+                    }
+
+                    .social-icons {
+                        display: flex;
+                        gap: 1px;
+                        justify-content: space-evenly;
+                        padding-top: 4px;
+
+                        svg {
+                            fill: var(--main-color);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    #great-together {
+        padding-top: 100px;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    #about-us {
+
+        /* CONNECTED COMMUNITIES */
+        #connected-communities {
+            padding: 80px 15px;
+            text-align: center;
+
+            .left {
+                .icon-group {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 20px;
+                }
+            }
+
+            .right {
+                padding-left: 0;
+                padding-right: 0;
+                margin-top: 50px;
+            }
+
+            .main-head {
+                padding: 0;
+                font-size: 28px;
+                line-height: 2.7rem;
+            }
+
+            .connected-communities-inner {
+                padding-top: 0px;
+
+                .left {
+                    padding: 0;
+
+                    .textdesc {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+
+        /* TRUSTED TECHNOLOGY PARTNERS */
+        #trusted-technology-partners {
+            padding: 80px 15px;
+
+            .main-head {
+                padding: 0;
+            }
+
+            .textdesc {
+                width: 100%;
+                padding: 0;
+            }
+
+            .trusted-technology-partners-icons {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+                padding-bottom: 50px;
+
+                img {
+                    width: 90% !important;
+                    padding-bottom: 15px;
+                }
+
+                .sap,
+                .aws,
+                .ibm {
+                    width: 70% !important;
+                }
+
+                .aws {
+                    width: 60% !important;
+                }
+            }
+
+            .creativity {
+                padding-top: 60px;
+
+                .left {
+                    text-align: center;
+                    padding: 30px 20px;
+                }
+
+                .right {
+                    padding-left: 0;
+                    padding-top: 40px;
+                    padding-right: 0;
+
+                    h3 {
+                        text-align: center;
+                        font-size: 30px;
+                        line-height: 2.8rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+
+            .choose-cloud-mantra {
+                text-align: center;
+                padding-top: 60px;
+
+                .main-head,
+                .textdesc {
+                    text-align: center;
+                }
+
+                .main-head {
+                    font-size: 30px;
+                    line-height: 2.6rem;
+                }
+
+                .choose-inner {
+                    padding-top: 30px;
+
+                    .left {
+                        padding: 0;
+
+                        img {
+                            height: 400px;
+                        }
+
+                    }
+
+                    .middle {
+                        margin-top: 30px;
+                        padding: 30px;
+                        height: auto;
+                        margin-bottom: 30px;
+
+                        .common-btn {
+                            margin: 0 auto;
+                            margin-top: 30px;
+                        }
+                    }
+
+                    .right {
+                        padding: 0;
+
+                        .second-box {
+                            margin-top: 25px;
+                        }
+                    }
+                }
+            }
+        }
+
+        /* REAL RESULTS */
+        #real-results {
+            text-align: center;
+            padding: 40px 15px;
+
+            .main-head,
+            .textdesc {
+                width: 100%;
+                padding: 0;
+
+            }
+
+            .textdesc {
+                margin-bottom: 0;
+            }
+
+            .real-results-top {
+                .result-box {
+                    margin-bottom: 20px;
+                }
+            }
+        }
+
+        /* MEET MISSION  */
+        #meet-mission {
+            padding-left: 15px;
+            padding-right: 15px;
+            text-align: center;
+
+            .left {
+                padding-right: 0;
+
+                h2.main-head {
+                    font-size: 30px;
+                }
+
+                .textdesc {
+                    width: 100%;
+                }
+            }
+
+            .mission-outer {
+                padding-left: 0;
+                padding-right: 0;
+                padding-bottom: 0;
+
+                .team-box {
+                    margin-top: 30px;
+                }
+            }
+        }
+
+        /* GREAT TOGETHER */
+        #great-together {
+            padding-top: 80px;
+        }
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+    #about-us {
+        #connected-communities {
+            .right {
+                padding-left: 0px;
+            }
+        }
+
+        #trusted-technology-partners {
+            .creativity {
+                .right {
+                    padding-left: 0px;
+                    padding-top: 30px;
+                }
+            }
+
+            .choose-cloud-mantra {
+
+                .main-head,
+                .textdesc {
+                    text-align: center;
+                }
+
+                .choose-inner {
+                    .middle {
+                        .textdesc {
+                            text-align: left;
+                        }
+
+                        .common-btn {
+                            margin-top: 30px;
+                        }
+                    }
+                }
+
+                .right {
+                    margin-top: 50px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+
+                    .second-box {
+                        margin-top: 0px !important;
+                    }
+                }
+
+            }
+        }
+
+        /* REAL RESULTS */
+        #real-results {
+
+            .main-head,
+            .textdesc {
+                width: 100%;
+                text-align: center;
+            }
+
+            .real-results-top {
+                .left {
+                    margin-right: 10px;
+                }
+
+                .right {
+                    margin-left: 10px;
+                }
+
+                .result-box {
+                    margin-bottom: 20px;
+                }
+            }
+        }
+
+        /* MEET MISSION */
+        #meet-mission {
+            .left {
+                text-align: center;
+                padding-bottom: 40px;
+
+                .textdesc {
+                    width: 90%;
+                    margin: 0 auto;
+                    padding-bottom: 25px;
+                }
+            }
+        }
+
+
+    }
+}
